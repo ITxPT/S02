@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ITxPT S02P06 AVMS service - Vehicle Monitoring operation RunToPattern state XML Example -->
+<VehicleMonitoringDelivery version="2.2.1">
+  <VehicleActivity>
+    <RecordedAtTime>2026-12-08T10:00:00Z</RecordedAtTime>
+    <ItemIdentifier>1</ItemIdentifier>
+    <JourneyPatternRef>JP-001</JourneyPatternRef>
+  </VehicleActivity>
+</VehicleMonitoringDelivery>
